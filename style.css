@@ -1,0 +1,117 @@
+:root {
+  --branco: #ffffff;
+  --azul-escuro: #000674;
+  --azul: #00c1fc;
+  --ciano: #66e8fe;
+  --preto: #00030c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--azul-escuro);
+  font-family: "Konkhmer Sleokchher", cursive;
+}
+
+header {
+  h2 {
+    color: var(--branco);
+    text-align: center;
+    padding: 2vw;
+    font-size: 5rem;
+  }
+}
+
+.primeira-secao {
+  min-height: 65vh;
+  display: flex;
+  justify-content: space-between;
+  grid-template-columns: 1fr 1fr;
+  align-items: center; 
+  background: var(--azul-escuro);
+  padding: 0 8rem;
+}
+
+.primeira-secao .esquerda {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.primeira-secao .circulos {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.primeira-secao .circulos div {
+  position: absolute;
+  border-radius: 50%;
+  background: var(--branco);
+}
+
+.c1 {
+  width: 12.3rem;
+  height: 12rem;
+  left: 10rem;
+  top: 14rem;
+}
+
+.c2 {
+  width: 10.3rem;
+  height: 10.4rem;
+  left: 26rem;
+  top: 22rem;
+}
+
+.c3 {
+  width: 7.5rem;
+  height: 7.5rem;
+  left: 12rem;
+  top: 36rem;
+}
+
+.primeira-secao .foto {
+  position: absolute;
+  z-index: 2;
+  top: 10rem;
+  left: 14rem;
+}
+
+.primeira-secao .foto img {
+  width: 18rem;
+  height: auto;
+}
+
+.primeira-secao .direita {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-end;
+  text-align: right;
+  gap: 2rem;
+}
+
+.primeira-secao .direita .texto {
+  color: var(--branco);
+}
+
+.primeira-secao .direita .texto h3 {
+  font-size: 5rem;
+}
+
+.primeira-secao .direita .texto p {
+  font-size: 2rem;
+}
+
+.primeira-secao .direita .botao {
+  color: var(--branco);
+  background-color: var(--ciano);
+  font-size: 1.7rem;
+  padding: 0.5rem 2rem;
+  border-radius: 1rem;
+}
