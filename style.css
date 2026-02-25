@@ -30,7 +30,7 @@ header {
   display: flex;
   justify-content: space-between;
   grid-template-columns: 1fr 1fr;
-  align-items: center; 
+  align-items: center;
   background: var(--azul-escuro);
   padding: 0 8rem;
 }
@@ -115,3 +115,163 @@ header {
   padding: 0.5rem 2rem;
   border-radius: 1rem;
 }
+
+.segunda-secao {
+  flex-direction: column;
+  position: relative;
+  padding-top: 3rem;
+}
+
+.segunda-secao .titulo {
+  color: var(--branco);
+  text-align: center;
+  padding: 1vw;
+  font-size: 2rem;
+  margin-top: 2rem;
+}
+
+.segunda-secao .cards {
+  margin-top: 52px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.segunda-secao .cards .card {
+  width: calc(20% - 20px);
+  aspect-ratio: 16/9;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  cursor: pointer;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.segunda-secao .cards .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.segunda-secao .cards .card:nth-child(1) {
+  background-image: url(img/cursos1.jpg);
+}
+
+.segunda-secao .cards .card:nth-child(2) {
+  background-image: url(img/cursos2.jpg);
+}
+
+.segunda-secao .cards .card:nth-child(3) {
+  background-image: url(img/cursos3.jpg);
+}
+
+.segunda-secao .cards .card:nth-child(4) {
+  background-image: url(img/cursos4.jpg);
+}
+
+.segunda-secao .cards .card:nth-child(5) {
+  background-image: url(img/cursos5.jpg);
+}
+
+.terceira-secao {
+  flex-direction: column;
+  position: relative;
+  padding-top: 3rem;
+}
+
+.terceira-secao .titulo {
+  color: var(--branco);
+  text-align: center;
+  padding: 1vw;
+  font-size: 2rem;
+  margin-top: 2rem;
+}
+
+.terceira-secao .cards {
+  margin-top: 52px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.terceira-secao .cards .card {
+  width: calc(20% - 20px);
+  aspect-ratio: 16/9;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  cursor: pointer;
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.terceira-secao .cards .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.terceira-secao .cards .card:nth-child(1) {
+  background-image: url(img/projetos1.jpg);
+}
+
+.terceira-secao .cards .card:nth-child(2) {
+  background-image: url(img/projetos2.jpg);
+}
+
+.terceira-secao .cards .card:nth-child(3) {
+  background-image: url(img/projetos3.jpg);
+}
+
+.terceira-secao .cards .card:nth-child(4) {
+  background-image: url(img/projetos4.jpg);
+}
+
+.terceira-secao .cards .card:nth-child(5) {
+  background-image: url(img/projetos5.jpg);
+}
+
+.quarta-secao {
+  flex-direction: column;
+  position: relative;
+  padding-top: 3rem;
+}
+
+.quarta-secao .titulo {
+  color: var(--branco);
+  text-align: center;
+  padding: 1vw;
+  font-size: 2rem;
+  margin-top: 2rem;
+}
+
+.quarta-secao .cards {
+  margin-top: 52px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.quarta-secao .cards .card {
+  width: calc(20% - 20px);
+  aspect-ratio: 16/9;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  cursor: pointer;
+  transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.quarta-secao .cards .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.quarta-secao .cards .card:nth-child(1) {
+  background-image: url(img/instagram.png);
+}
+
+.quarta-secao .cards .card:nth-child(2) {
+  background-image: url(img/twitter.jpg);
+}
+
+.quarta-secao .cards .card:nth-child(3) {
+  background-image: url(img/tt.jpg);
+}
+
