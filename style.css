@@ -32,7 +32,6 @@ header {
   grid-template-columns: 1fr 1fr;
   align-items: center;
   background: var(--azul-escuro);
-  padding: 0 8rem;
 }
 
 .primeira-secao .esquerda {
@@ -91,9 +90,10 @@ header {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: flex-end;
-  text-align: right;
+  align-items: center;
+  text-align: left;
   gap: 2rem;
+  margin-right: 8%;
 }
 
 .primeira-secao .direita .texto {
@@ -101,7 +101,7 @@ header {
 }
 
 .primeira-secao .direita .texto h3 {
-  font-size: 5rem;
+  font-size: 4rem;
 }
 
 .primeira-secao .direita .texto p {
@@ -200,7 +200,9 @@ header {
   background-position: center;
   border-radius: 12px;
   cursor: pointer;
-  transition:transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .terceira-secao .cards .card:hover {
@@ -255,7 +257,9 @@ header {
   background-position: center;
   border-radius: 12px;
   cursor: pointer;
-  transition:transform 0.3s ease, box-shadow 0.3s ease;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
 }
 
 .quarta-secao .cards .card:hover {
@@ -275,3 +279,96 @@ header {
   background-image: url(img/tt.jpg);
 }
 
+@media (max-width: 500px) {
+  header h2 {
+    color: var(--branco);
+    text-align: center;
+    font-size: 2rem;
+  }
+
+  .primeira-secao {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .primeira-secao .esquerda {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .primeira-secao .circulos {
+    position: static;
+    inset: 0;
+    z-index: 1;
+  }
+
+  .primeira-secao .circulos div {
+    border-radius: 50%;
+    background: var(--branco);
+  }
+
+  .c1 {
+    width: 12.3rem;
+    height: 12rem;
+    left: 10%;
+    top: 30%;
+  }
+
+  .c2 {
+    width: 8.3rem;
+    height: 8.4rem;
+    left: 65%;
+    top: 65%;
+  }
+
+  .c3 {
+    width: 6.5rem;
+    height: 6.5rem;
+    left: 15%;
+    top: 110%;
+  }
+
+  .primeira-secao .foto {
+    position: relative;
+    z-index: 2;
+    top: 10%;
+    left: 5%;
+  }
+
+  .primeira-secao .foto img {
+    width: 15rem;
+    height: auto;
+  }
+
+  .primeira-secao .direita {
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+    margin-left: 8%;
+  }
+
+  .primeira-secao .direita .texto {
+    color: var(--branco);
+    line-height: 1.6;
+    text-align: left;
+  }
+
+  .primeira-secao .direita .texto h3 {
+    font-size: clamp(2rem, 6vw, 2.8rem);
+    text-align: center;
+  }
+
+  .primeira-secao .direita .texto p {
+    font-size: clamp(1.5rem, 2vw, 1.2rem);
+  }
+
+  .primeira-secao .direita .botao {
+    color: var(--branco);
+    background-color: var(--ciano);
+    font-size: 1.7rem;
+    padding: 0.5rem 2rem;
+    border-radius: 1rem;
+  }
+}
