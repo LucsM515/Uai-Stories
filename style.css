@@ -9,6 +9,7 @@
 * {
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 body {
@@ -16,21 +17,28 @@ body {
   font-family: "Konkhmer Sleokchher", cursive;
 }
 
-header {
-  h2 {
-    color: var(--branco);
-    text-align: center;
-    padding: 2vw;
-    font-size: 5rem;
-  }
+header h1 {
+  color: var(--branco);
+  text-align: center;
+  padding: 2vw;
+  font-size: 5rem;
+}
+
+.titulo {
+  color: var(--branco);
+  text-align: center;
+  padding: 1vw;
+  font-size: 2rem;
+  margin-top: 2rem;
 }
 
 .primeira-secao {
-  min-height: 65vh;
-  display: flex;
-  justify-content: space-between;
-  grid-template-columns: 1fr 1fr;
+  flex-direction: column;
+  justify-content: center;
   align-items: center;
+  gap: 2rem;
+
+  padding: 2rem 1rem;
   background: var(--azul-escuro);
 }
 
@@ -39,6 +47,8 @@ header {
   display: flex;
   justify-content: center;
   align-items: center;
+  flex: 1;
+  min-height: 350px;
 }
 
 .primeira-secao .circulos {
@@ -75,15 +85,20 @@ header {
 }
 
 .primeira-secao .foto {
-  position: absolute;
+  position: relative;
   z-index: 2;
-  top: 10rem;
-  left: 14rem;
+
+  top: 0;
+  left: 0;
+
+  transform: none;
 }
 
 .primeira-secao .foto img {
-  width: 18rem;
+  width: 100%;
+  max-width: 18rem;
   height: auto;
+  display: block;
 }
 
 .primeira-secao .direita {
@@ -93,7 +108,7 @@ header {
   align-items: center;
   text-align: left;
   gap: 2rem;
-  margin-right: 8%;
+  flex: 1;
 }
 
 .primeira-secao .direita .texto {
@@ -108,49 +123,49 @@ header {
   font-size: 2rem;
 }
 
-.primeira-secao .direita .botao {
+.botao {
+  display: inline-block;
+  text-decoration: none;
   color: var(--branco);
   background-color: var(--ciano);
   font-size: 1.7rem;
   padding: 0.5rem 2rem;
   border-radius: 1rem;
+  transition: 0.3s;
 }
 
-.segunda-secao {
-  flex-direction: column;
+.primeira-secao .direita .botao:hover {
+  transform: scale(1.05);
+}
+
+.segunda-secao,
+.terceira-secao,
+.quarta-secao {
   position: relative;
   padding-top: 3rem;
 }
 
-.segunda-secao .titulo {
-  color: var(--branco);
-  text-align: center;
-  padding: 1vw;
-  font-size: 2rem;
-  margin-top: 2rem;
-}
-
-.segunda-secao .cards {
-  margin-top: 52px;
+.cards {
   display: flex;
-  justify-content: space-between;
+  margin-top: 52px;
 }
 
-.segunda-secao .cards .card {
+.cards .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.cards .card {
   width: calc(20% - 20px);
   aspect-ratio: 16/9;
   background-size: cover;
   background-position: center;
   border-radius: 12px;
   cursor: pointer;
+
   transition:
     transform 0.3s ease,
     box-shadow 0.3s ease;
-}
-
-.segunda-secao .cards .card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
 }
 
 .segunda-secao .cards .card:nth-child(1) {
@@ -173,43 +188,6 @@ header {
   background-image: url(img/cursos5.jpg);
 }
 
-.terceira-secao {
-  flex-direction: column;
-  position: relative;
-  padding-top: 3rem;
-}
-
-.terceira-secao .titulo {
-  color: var(--branco);
-  text-align: center;
-  padding: 1vw;
-  font-size: 2rem;
-  margin-top: 2rem;
-}
-
-.terceira-secao .cards {
-  margin-top: 52px;
-  display: flex;
-  justify-content: space-between;
-}
-
-.terceira-secao .cards .card {
-  width: calc(20% - 20px);
-  aspect-ratio: 16/9;
-  background-size: cover;
-  background-position: center;
-  border-radius: 12px;
-  cursor: pointer;
-  transition:
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
-}
-
-.terceira-secao .cards .card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
-}
-
 .terceira-secao .cards .card:nth-child(1) {
   background-image: url(img/projetos1.jpg);
 }
@@ -228,41 +206,6 @@ header {
 
 .terceira-secao .cards .card:nth-child(5) {
   background-image: url(img/projetos5.jpg);
-}
-
-.quarta-secao {
-  flex-direction: column;
-  position: relative;
-  padding-top: 3rem;
-}
-
-.quarta-secao .titulo {
-  color: var(--branco);
-  text-align: center;
-  padding: 1vw;
-  font-size: 2rem;
-  margin-top: 2rem;
-}
-
-.quarta-secao .cards {
-  margin-top: 52px;
-  display: flex;
-  justify-content: space-evenly;
-}
-
-.quarta-secao .cards .card {
-  width: calc(20% - 20px);
-  aspect-ratio: 16/9;
-  background-size: cover;
-  background-position: center;
-  border-radius: 12px;
-  cursor: pointer;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
-
-.quarta-secao .cards .card:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
 }
 
 .quarta-secao .cards .card:nth-child(1) {
@@ -301,15 +244,18 @@ header {
 }
 
 @media (max-width: 500px) {
-  header h2 {
+  header h1 {
     color: var(--branco);
     text-align: center;
-    font-size: 2rem;
+    font-size: clamp(2rem, 8vw, 3rem);
   }
 
   .primeira-secao {
     flex-direction: column;
+    justify-content: center;
+    align-items: center;
     gap: 2rem;
+    padding: 2rem 1rem;
   }
 
   .primeira-secao .esquerda {
@@ -317,47 +263,46 @@ header {
     display: flex;
     justify-content: center;
     align-items: center;
+    min-height:350px;
   }
 
   .primeira-secao .circulos {
     position: static;
-    inset: 0;
     z-index: 1;
   }
 
   .primeira-secao .circulos div {
-    border-radius: 50%;
-    background: var(--branco);
+    position:absolute;
   }
 
   .c1 {
     width: 11.3rem;
     height: 11rem;
     left: 2rem;
-    top: 11rem;
+    top: 7rem;
   }
 
   .c2 {
     width: 7.3rem;
     height: 7.4rem;
     left: 17rem;
-    top: 19rem;
+    top: 14rem;
   }
 
   .c3 {
     width: 6.5rem;
     height: 6.5rem;
     left: 4rem;
-    top: 26rem;
+    top: 20rem;
   }
 
   .primeira-secao .foto {
-    position: relative;
-    z-index: 2;
-    top: 10%;
-    left: 5%;
+    position:relative;
+    z-index:2;
+    
   }
 
+  
   .primeira-secao .foto img {
     width: 15rem;
     height: auto;
@@ -463,8 +408,7 @@ header {
     font-size: 0.85rem;
   }
 
-  .footer .creditos span{ 
-   color: var(--preto);
+  .footer .creditos span {
+    color: var(--preto);
   }
-
 }
